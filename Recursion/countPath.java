@@ -11,4 +11,4 @@ public class countPath {
 
         return count(r, c-1) + count(r-1, c);
     }
-}3
+}
